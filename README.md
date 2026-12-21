@@ -1,6 +1,4 @@
-<p align="center"><img src="logo-voxka.png" width="112" alt="Logo de VOXKA, une onde sonore qui traverse un verre"></p>
-
-<h1 align="center">VOXKA</h1>
+<h1 align="center"><img src="logo-voxka.png" width="384" alt="VOXKA"></h1>
 
 <p align="center"><strong>Mon studio vocal sur Mac pour cloner ma voix, faire parler mes textes et transcrire mes enregistrements.</strong></p>
 
