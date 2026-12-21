@@ -12,7 +12,7 @@ J’aime beaucoup ce qu’on peut faire avec ElevenLabs. J’avais envie de voir
 
 Et des essais, j’en fais beaucoup. Quand j’écoute ma voix lire un texte, il suffit parfois d’un mot coupé ou d’une intonation qui monte à la fin d’une phrase pour que je me dise « là, ce n’est plus moi ». C’est ce qui m’a donné envie de pouvoir sélectionner ce mot, refaire uniquement la phrase et garder tout le reste de la prise.
 
-Pour le nom, j’ai mélangé *vox*, la voix en latin, avec un peu de vodka. D’où le verre dans le logo.
+Pour le nom, j’ai mélangé *Vox* et *EphKa*. Et comme VOXKA sonne un peu comme « vodka », j’ai trouvé ça marrant de mettre un shot de vodka dans le logo.
 
 ## Ma voix dans une autre langue
 
