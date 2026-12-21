@@ -1,4 +1,4 @@
-<h1 align="center"><img src="logo-voxka.png?v=23" width="384" alt="VOXKA"></h1>
+<h1 align="center"><img src="https://raw.githubusercontent.com/FabienEphKa/VOXKA/256aa176179cb14d8e5a3fa08392542181b49f9d/logo-voxka.png" width="384" alt="VOXKA"></h1>
 
 <p align="center"><strong>Mon studio vocal sur Mac pour cloner ma voix, faire parler mes textes et transcrire mes enregistrements.</strong></p>
 
@@ -18,7 +18,7 @@ Je peux écrire en français, choisir une autre langue et relire la traduction j
 
 Un exemple qui m’a donné du fil à retordre, c’est « Dis donc, on vient plus en soirée ? ». Je taquine un ami qu’on ne voit plus aux fêtes. Si la traduction laisse entendre qu’on vient plus souvent le soir, le sens de la conversation change complètement.
 
-![Le studio de VOXKA avec un texte français et sa version anglaise modifiable](01-studio.png?v=23)
+![Le studio de VOXKA avec un texte français et sa version anglaise modifiable](https://raw.githubusercontent.com/FabienEphKa/VOXKA/256aa176179cb14d8e5a3fa08392542181b49f9d/01-studio.png)
 
 ## Des voix prêtes à utiliser ou ma propre voix
 
@@ -32,7 +32,7 @@ Si je veux retrouver ma propre voix, j’ai trois possibilités.
 
 Je compare les trois sur un même texte. Pour une narration, je cherche à retrouver mon débit naturel. Pour un dialogue, je veux surtout entendre la différence entre une réplique chuchotée et une réplique lancée avec colère.
 
-![Les trois modes de clonage et les durées d’enregistrement conseillées](02-clonage.png?v=23)
+![Les trois modes de clonage et les durées d’enregistrement conseillées](https://raw.githubusercontent.com/FabienEphKa/VOXKA/256aa176179cb14d8e5a3fa08392542181b49f9d/02-clonage.png)
 
 ## De la dictée à la voix off
 
@@ -40,7 +40,7 @@ Je peux dicter une idée au micro ou importer un fichier audio ou vidéo, corrig
 
 Pour les passages délicats, le mode **Haute fidélité** génère trois lectures de chaque phrase, les compare et assemble les prises retenues. Ça prend plus de temps, alors je l’active quand j’en ai besoin.
 
-![La transcription dans VOXKA avec le micro et l’import de fichiers](03-transcription.png?v=23)
+![La transcription dans VOXKA avec le micro et l’import de fichiers](https://raw.githubusercontent.com/FabienEphKa/VOXKA/256aa176179cb14d8e5a3fa08392542181b49f9d/03-transcription.png)
 
 ## La prochaine étape
 
